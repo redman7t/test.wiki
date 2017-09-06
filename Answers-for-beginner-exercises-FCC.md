@@ -1,6 +1,6 @@
 Basic Algorithm Scripting: Chunky Monkey
 
-`function chunkArrayInGroups(arr, size) {
+function chunkArrayInGroups(arr, size) {
   	if(size > arr.length){
 		console.log("ERROR!!! Grouping amount is bigger than array length!")
 		return -1;
@@ -28,4 +28,5 @@ Basic Algorithm Scripting: Chunky Monkey
   	return storeArray;
 }
 
-chunkArrayInGroups(["a", "b", "c", "d"], 3);`
+chunkArrayInGroups(["a", "b", "c", "d"], 3);
+
